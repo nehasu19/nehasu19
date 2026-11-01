@@ -1,82 +1,57 @@
-# Hi 👋, I'm Sneha Singh
+<h1 align="center">Hi 👋, I'm Sneha Singh</h1>
+<h3 align="center">QA Automation Engineer moving into AI Engineering — I test, automate and build AI-powered tools</h3>
 
-## 🚀 QA Automation Engineer | AI Engineering Enthusiast
+<p align="center">
+  <a href="https://nehasu19.github.io"><img src="https://img.shields.io/badge/Portfolio-nehasu19.github.io-0f766e?style=for-the-badge" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/sneha-singh-606b6225/"><img src="https://img.shields.io/badge/LinkedIn-Sneha%20Singh-0a66c2?style=for-the-badge&logo=linkedin" alt="LinkedIn"></a>
+</p>
 
-I am a Quality Assurance Engineer with experience across manual testing, API testing, and test automation in both consulting and product-based environments. I have worked closely with engineering and product teams to ensure high-quality, reliable software delivery across enterprise-scale and client-facing applications.
+I'm a Quality Assurance Engineer with experience in manual testing, API testing and test automation across consulting and product companies — including enterprise applications, healthcare and Android Automotive. Now I'm bringing that quality mindset to AI: building LLM-powered tools and testing how AI systems behave.
 
-### 💼 Professional Experience
-
-- Quality Assurance & Test Automation
-- API Testing & Integration Validation
-- CI/CD Quality Engineering
-- Android Automotive Testing
-- Healthcare Domain Testing
-- Enterprise Application Testing
-- Framework Development & Automation Strategy
-
-### 🤖 Current AI Engineering Journey
-
-I am actively transitioning toward AI Engineering and AI-assisted software development, exploring how modern AI technologies can improve software engineering workflows, quality processes, and productivity.
-
-Currently focused on:
-
-- AI-assisted Test Automation
-- LLM Testing & Validation
-- AI Application Quality Engineering
-- Workflow Automation using AI Tools
-- API Testing for AI-powered Applications
-- Intelligent Automation Solutions
-
-### 🛠️ Tech Stack
-
-#### Testing & Automation
-- Selenium
-- Playwright
-- API Testing
-- Postman
-- Test Automation Frameworks
-
-#### Development & DevOps
-- Git
-- GitHub
-- CI/CD
-- Agile Methodologies
-
-#### AI & Productivity Tools
-- GitHub Copilot
-- Cursor
-- OpenAI Codex
-- Model Context Protocol (MCP)
-- Claude
-
-### 🌱 Currently Learning
-
-- AI Engineering
-- LLM-Based Application Development
-- AI Testing Strategies
-- Agentic Workflows
-- AI-Native Software Development Practices
-
-### 🎯 Career Interests
-
-- AI Engineer
-- AI Application Developer
-- Senior QA Automation Engineer
-- Quality Engineering for AI Systems
-- Intelligent Automation Platforms
-
-### 🤝 Open to Collaborate
-
-- Automation Framework Development
-- AI Testing & Validation Projects
-- Workflow Automation Solutions
-- Open Source Quality Engineering Projects
-
-### 📫 Connect With Me
-
-- LinkedIn: www.linkedin.com/in/sneha-singh-606b6225/
-- GitHub: github.com/nehasu19
+**Open to roles:** AI Engineer · AI Application Developer · Senior QA Automation Engineer · Quality Engineering for AI Systems
 
 ---
 
-⭐ Bridging traditional Quality Engineering with AI-native development practices.
+## 🚀 Featured projects
+
+### [🎯 Job Radar](https://github.com/nehasu19/job-radar) &nbsp;`Claude skill` `Agentic workflow` `HTML`
+An AI agent skill that runs a personal job search: searches 10+ job boards and career pages, checks each posting is still live, **scores every job 0–100 against your resume**, logs matches in a de-duplicated tracker and drafts truthful tailored resumes and cover letters.
+- Designed with guardrails: never applies, submits forms or contacts anyone; never invents experience
+- Versioned releases (v1 → v3): scheduled daily runs, weekly digest, closed-posting detection, tracker stats
+- **Why it matters:** shows agent design, prompt/skill engineering and safety-first thinking for AI tools
+
+### [🛡️ Privacy-First AI Router & Cost Optimizer](https://github.com/nehasu19/privacy-ai-router) &nbsp;`React 19` `TypeScript` `Tailwind` `WebGPU` &nbsp;→ [**Live demo**](https://nehasu19.github.io/privacy-ai-router/)
+An interactive web app that estimates monthly LLM API costs by model tier and **routes sensitive workloads to private, on-device models** in the browser via WebGPU (zero data egress).
+- Cost calculator based on token volume and provider pricing tiers
+- Privacy toggle that switches recommendations from cloud to local models (e.g. SmolLM2, Llama 3.2 1B)
+- Deployed with GitHub Pages
+- **Why it matters:** shows LLM cost/privacy trade-offs and front-end delivery end to end
+
+### [🤖 Discord AI Agent](https://github.com/nehasu19/discord-agent) &nbsp;`Python` `discord.py` `async`
+A Discord bot that reads messages and replies in context, in both servers and DMs, with typing indicators and graceful error handling.
+- Async event-driven architecture, secrets kept out of version control via `.env`
+- **Why it matters:** shows Python, async APIs and building conversational agents
+
+### 🧪 Test automation work
+- [**PythonTest**](https://github.com/nehasu19/PythonTest) — Selenium browser automation in Python
+- [**cypress-realworld-app**](https://github.com/nehasu19/cypress-realworld-app) — working with Cypress testing patterns on a real-world payment app
+
+---
+
+## 🛠️ Tech stack
+
+**Testing & automation:** Selenium · Playwright · Cypress · Postman · API testing · Test framework design  
+**Languages & frameworks:** Python · TypeScript · Java · React · Tailwind CSS  
+**AI:** Claude · Model Context Protocol (MCP) · Agentic workflows · LLM testing & validation · GitHub Copilot · Cursor · OpenAI Codex  
+**DevOps & process:** Git · GitHub Actions / CI/CD · GitHub Pages · Agile
+
+## 💼 Experience areas
+QA & test automation · API & integration testing · CI/CD quality engineering · Android Automotive testing · Healthcare domain testing · Enterprise application testing
+
+## 🌱 Currently learning
+LLM application development · AI testing strategies · Agentic workflows · AI-native development practices
+
+---
+
+<p align="center"><b>⭐ Bridging traditional Quality Engineering with AI-native development.</b><br>
+📫 Reach me on <a href="https://www.linkedin.com/in/sneha-singh-606b6225/">LinkedIn</a></p>
