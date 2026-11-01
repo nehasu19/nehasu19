@@ -20,6 +20,13 @@ An AI agent skill that runs a personal job search: searches 10+ job boards and c
 - Versioned releases (v1 → v3): scheduled daily runs, weekly digest, closed-posting detection, tracker stats
 - **Why it matters:** shows agent design, prompt/skill engineering and safety-first thinking for AI tools
 
+### [⚖️ Decision Model Comparison](https://github.com/nehasu19/decision-model-comparison) &nbsp;`Python` `Streamlit` `LLM evaluation`
+A test bench that sends the same 74 test cases to three AI "decision models" (Laya, GLiNER2.5-Decide and Jev) and compares their answers side by side in a Streamlit dashboard.
+- 10 test groups: intent routing, sentiment, spam, urgency, 15 topics, four languages, long text, arithmetic and RAG answer correctness
+- Scores per model, charts per test group and a filterable table of every case (models disagree, any failed, all passed)
+- Data-driven test cases in CSV with validation on start; documents fairness caveats and keeps API keys out of the repo
+- **Why it matters:** applies QA discipline to AI — repeatable evaluation of model quality across local and hosted models
+
 ### [🛡️ Privacy-First AI Router & Cost Optimizer](https://github.com/nehasu19/privacy-ai-router) &nbsp;`React 19` `TypeScript` `Tailwind` `WebGPU` &nbsp;→ [**Live demo**](https://nehasu19.github.io/privacy-ai-router/)
 An interactive web app that estimates monthly LLM API costs by model tier and **routes sensitive workloads to private, on-device models** in the browser via WebGPU (zero data egress).
 - Cost calculator based on token volume and provider pricing tiers
