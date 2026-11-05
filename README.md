@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Sneha Singh</h1>
-<h3 align="center">QA Automation Engineer moving into AI Engineering — I test, automate and build AI-powered tools</h3>
+<h3 align="center">Automation Engineer and  AI enthusiast — I test, automate and build AI-powered tools</h3>
 
 <p align="center">
   <a href="https://nehasu19.github.io"><img src="https://img.shields.io/badge/Portfolio-nehasu19.github.io-0f766e?style=for-the-badge" alt="Portfolio"></a>
