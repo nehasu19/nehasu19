@@ -1,64 +1,68 @@
 <h1 align="center">Hi 👋, I'm Sneha Singh</h1>
-<h3 align="center">Automation Engineer and  AI enthusiast — I test, automate and build AI-powered tools</h3>
+<h3 align="center">Senior QA & Automation Engineer & Agentic AI Builder — I test, automate, and build reliable AI-powered tools</h3>
 
 <p align="center">
   <a href="https://nehasu19.github.io"><img src="https://img.shields.io/badge/Portfolio-nehasu19.github.io-0f766e?style=for-the-badge" alt="Portfolio"></a>
   <a href="https://www.linkedin.com/in/sneha-singh-606b6225/"><img src="https://img.shields.io/badge/LinkedIn-Sneha%20Singh-0a66c2?style=for-the-badge&logo=linkedin" alt="LinkedIn"></a>
 </p>
 
-I'm a Quality Assurance Engineer with experience in manual testing, API testing and test automation across consulting and product companies — including enterprise applications, healthcare and Android Automotive. Now I'm bringing that quality mindset to AI: building LLM-powered tools and testing how AI systems behave.
+I'm a Senior QA & Test Automation Engineer with 12+ years of experience across automotive simulation (`vCar`), Android Automotive, aviation seatback systems, healthcare, financial platforms, and enterprise software. Now I combine structured QA rigor with agentic AI engineering—separating deterministic code and guardrails from LLM reasoning to build dependable AI workflows and evaluation harnesses.
 
-**Open to roles:** AI Engineer · AI Application Developer · Senior QA Automation Engineer · Quality Engineering for AI Systems
+**Open to roles:** Senior/Lead QA Automation Engineer · Quality & Release Engineering · AI Evaluation & Reliability Engineer · Technical Product Owner (Munich / Remote)
 
 ---
 
 ## 🚀 Featured projects
 
-### [🎯 Job Radar](https://github.com/nehasu19/job-radar) &nbsp;`Claude skill` `Agentic workflow` `HTML`
-An AI agent skill that runs a personal job search: searches 10+ job boards and career pages, checks each posting is still live, **scores every job 0–100 against your resume**, logs matches in a de-duplicated tracker and drafts truthful tailored resumes and cover letters.
-- Designed with guardrails: never applies, submits forms or contacts anyone; never invents experience
-- Versioned releases (v1 → v3): scheduled daily runs, weekly digest, closed-posting detection, tracker stats
-- **Why it matters:** shows agent design, prompt/skill engineering and safety-first thinking for AI tools
+### [🎯 Job Radar](https://github.com/nehasu19/job-radar) &nbsp;`Python` `LangChain` `Multi-Model` `React Native` &nbsp;→ [**Web app**](https://nehasu19.github.io/job-radar/)
+An automated job discovery, resume-scoring, and tailoring pipeline with a cross-platform React / React Native interface and web deployment (released through `v4.0.0`).
+- Uses LangChain with multi-model API switching (e.g., OpenAI/GPT and other providers) plus custom portable skills (`SKILL.md`)
+- Separates deterministic Python filtering, schema checks, and guardrails from LLM generation—never applies or fabricates experience
+- **Why it matters:** shows practical multi-model orchestration, deterministic guardrails, and end-to-end product delivery
 
 ### [⚖️ Decision Model Comparison](https://github.com/nehasu19/decision-model-comparison) &nbsp;`Python` `Streamlit` `LLM evaluation`
-A test bench that sends the same 74 test cases to three AI "decision models" (Laya, GLiNER2.5-Decide and Jev) and compares their answers side by side in a Streamlit dashboard.
-- 10 test groups: intent routing, sentiment, spam, urgency, 15 topics, four languages, long text, arithmetic and RAG answer correctness
-- Scores per model, charts per test group and a filterable table of every case (models disagree, any failed, all passed)
-- Data-driven test cases in CSV with validation on start; documents fairness caveats and keeps API keys out of the repo
-- **Why it matters:** applies QA discipline to AI — repeatable evaluation of model quality across local and hosted models
+A structured test bench running 74 test cases across 10 categories against three AI decision models and comparing outputs side by side in a Streamlit dashboard.
+- Covers intent routing, sentiment, spam, urgency, topics, multilingual inputs, long text, arithmetic, and RAG answer correctness
+- Validates CSV test datasets on startup, highlights model disagreements and failures, and keeps API keys out of version control
+- **Why it matters:** applies systematic QA benchmarking, edge-case coverage, and repeatable evaluation to AI models
 
-### [🛡️ Privacy-First AI Router & Cost Optimizer](https://github.com/nehasu19/privacy-ai-router) &nbsp;`React 19` `TypeScript` `Tailwind` `WebGPU` &nbsp;→ [**Live demo**](https://nehasu19.github.io/privacy-ai-router/)
-An interactive web app that estimates monthly LLM API costs by model tier and **routes sensitive workloads to private, on-device models** in the browser via WebGPU (zero data egress).
-- Cost calculator based on token volume and provider pricing tiers
-- Privacy toggle that switches recommendations from cloud to local models (e.g. SmolLM2, Llama 3.2 1B)
-- Deployed with GitHub Pages
-- **Why it matters:** shows LLM cost/privacy trade-offs and front-end delivery end to end
+### [🛡️ Privacy-First AI Router & Cost Optimizer](https://github.com/nehasu19/privacy-ai-router) &nbsp;`React` `TypeScript` `Vite` `Tailwind` &nbsp;→ [**Live demo**](https://nehasu19.github.io/privacy-ai-router/)
+An interactive web application for estimating monthly LLM API costs across model tiers and routing privacy-sensitive tasks to local/on-device models.
+- Models token volume and provider cost trade-offs with privacy-aware routing options
+- Built with React, TypeScript, Vite, and Tailwind CSS and published via GitHub Pages
+- **Why it matters:** demonstrates practical cost/latency/privacy trade-offs in AI system architecture
+
+### [🔀 Tiered Skill Route](https://github.com/nehasu19/tiered-skill-route) &nbsp;`Agentic AI` `SKILL.md` `Deterministic Gates`
+Portable cross-model `SKILL.md` workflows and routing patterns designed to match tasks across budget, mid-tier, and flagship models with deterministic validation checks.
+- Focuses on keeping token cost and latency predictable while enforcing clear pass/fail gates on model outputs
+- **Why it matters:** reflects production-minded AI orchestration rather than ad-hoc prompting
 
 ### [🤖 Discord AI Agent](https://github.com/nehasu19/discord-agent) &nbsp;`Python` `discord.py` `async`
-A Discord bot that reads messages and replies in context, in both servers and DMs, with typing indicators and graceful error handling.
-- Async event-driven architecture, secrets kept out of version control via `.env`
-- **Why it matters:** shows Python, async APIs and building conversational agents
+An async event-driven Discord bot that reads context across channels and DMs with clean error handling and environment-based secret management.
+- **Why it matters:** shows asynchronous Python service design and conversational agent integration
 
-### 🧪 Test automation work
-- [**PythonTest**](https://github.com/nehasu19/PythonTest) — Selenium browser automation in Python
-- [**cypress-realworld-app**](https://github.com/nehasu19/cypress-realworld-app) — working with Cypress testing patterns on a real-world payment app
+### 🧪 Test automation & simulation work
+- [**PythonTest**](https://github.com/nehasu19/PythonTest) — `pytest`, Selenium, and Python test automation patterns
+- [**cypress-realworld-app**](https://github.com/nehasu19/cypress-realworld-app) — end-to-end testing workflows on a real-world payment application
+- **Simulation & Release Verification:** Hands-on experience executing `vCar` virtual vehicle simulation tests, Appium/Selenium automation, and multi-PU release verification
 
 ---
 
 ## 🛠️ Tech stack
 
-**Testing & automation:** Selenium · Playwright · Cypress · Postman · API testing · Test framework design  
-**Languages & frameworks:** Python · TypeScript · Java · React · Tailwind CSS  
-**AI:** Claude · Model Context Protocol (MCP) · Agentic workflows · LLM testing & validation · GitHub Copilot · Cursor · OpenAI Codex  
-**DevOps & process:** Git · GitHub Actions / CI/CD · GitHub Pages · Agile
+**Testing & automation:** Python (`pytest`, `pandas`, Appium, Selenium) · C# (Selenium, Coded UI) · REST/API testing (Swagger, Postman, RestAssured) · JMeter · SQL validation · Cypress / Playwright  
+**Languages & frameworks:** Python · TypeScript · C# · React · React Native · Vite · Tailwind CSS  
+**AI & agentic tooling:** LangChain · LangGraph · Model Context Protocol (MCP) · Local models (LM Studio) · Guardrails & LLM evals · Claude Code · GitHub Copilot · Cursor  
+**DevOps, simulation & QA process:** Git · GitHub Actions · Azure DevOps · TFS CI · Docker · Coolify · `vCar` simulation · Jira / Xray · Confluence · ISTQB & CSM
 
-## 💼 Experience areas
-QA & test automation · API & integration testing · CI/CD quality engineering · Android Automotive testing · Healthcare domain testing · Enterprise application testing
+## 💼 Experience & credentials
+- **Domains:** Automotive (`vCar` simulation, Android Automotive) · Aviation seatback applications · Healthcare & financial platforms · Enterprise software
+- **Credentials:** ISTQB Certified Tester · Certified Scrum Master (CSM) · MIT Professional Education (*Applied Agentic AI for Organizational Transformation*, July 2026)
 
-## 🌱 Currently learning
-LLM application development · AI testing strategies · Agentic workflows · AI-native development practices
+## 🌱 Currently exploring
+ISTQB AI Testing (CT-AI v1.0) preparation · Deterministic guardrails & LLM evaluation harnesses · Offline/air-gapped AI setups · Simulation environments (PX4 SITL / Gazebo / MAVSDK-Python)
 
 ---
 
-<p align="center"><b>⭐ Bridging traditional Quality Engineering with AI-native development.</b><br>
+<p align="center"><b>⭐ Bridging 12+ years of Quality Engineering with reliable, guardrail-backed AI systems.</b><br>
 📫 Reach me on <a href="https://www.linkedin.com/in/sneha-singh-606b6225/">LinkedIn</a></p>
